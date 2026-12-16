@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this work using the metadata below."
+type: software
+title: "Velocity occupancy and smooth continuation for periodic hard spheres"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: Independent Researcher
+date-released: 2026-12-17
+license: MIT
+preferred-citation:
+  type: manuscript
+  title: "Velocity occupancy and smooth continuation for periodic hard spheres"
+  authors:
+    - family-names: Chen
+      given-names: Bo
+      affiliation: Independent Researcher
+  year: 2026

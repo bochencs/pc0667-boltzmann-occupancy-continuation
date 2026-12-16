@@ -1,0 +1,51 @@
+{
+  "baseline": [
+    "exact loss absorption",
+    "uniform higher-weight majorant",
+    "Carleman plane integral",
+    "ball gain from scattering angles agrees with ray formula",
+    "critical weak exponent for ball scaling",
+    "two-circle kernel, Legendre degree 0",
+    "two-circle kernel, Legendre degree 1",
+    "two-circle kernel, Legendre degree 2",
+    "two-circle kernel, Legendre degree 3",
+    "two-circle kernel, Legendre degree 4",
+    "two-circle kernel, Legendre degree 5",
+    "two-circle kernel, Legendre degree 6",
+    "two-circle kernel, Legendre degree 7",
+    "two-circle kernel, Legendre degree 8"
+  ],
+  "funk_square": {
+    "absolute_error_below": "1e-60",
+    "decimal_digits": 70,
+    "degrees": [
+      0,
+      64
+    ],
+    "nodes": 80
+  },
+  "geometry": {
+    "cases": 30000,
+    "seed": 667,
+    "truncated": 20165,
+    "weights": [
+      64,
+      65,
+      128,
+      1024,
+      10000
+    ]
+  },
+  "profiles": {
+    "arithmetic": "rational",
+    "copy_scales": 32,
+    "dyadic_shells": 32,
+    "shrinking_scales": 32
+  },
+  "radial_net_over_ball": {
+    "0.001": "0.9999573342853185",
+    "0.01": "0.9957428384971277",
+    "0.1": "0.6553289280750268"
+  },
+  "status": "passed"
+}
