@@ -1,6 +1,6 @@
 # Velocity occupancy and smooth continuation for periodic hard spheres
 
-**Bo Chen · Independent Researcher · 2026 · PC-000667**
+**Bo Chen · University of Hong Kong · 2026 · PC-000667**
 
 For the three-dimensional periodic hard-sphere Boltzmann equation, a smooth rapidly decreasing solution extends past a finite endpoint if the spatial supremum of its velocity-ball occupancy is integrable in time. Theorem 2.1 gives an explicit weighted supremum bound. The weak velocity quasi-norm of exponent $3/4$ suffices, and §5 proves sharpness for the instantaneous weighted-maximum estimate.
 
